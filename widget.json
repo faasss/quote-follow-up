@@ -1,0 +1,35 @@
+{
+  "name": "quote-follow-up",
+  "author": "faasss",
+  "url": "https://github.com/faasss/quote-follow-up",
+  "version": "0.1.0",
+  "minAppVersion": "3.7.0",
+  "displayName": {
+    "default": "Quote Follow-Up",
+    "zh-CN": "报价跟进"
+  },
+  "description": {
+    "default": "Track sent quotes and see Day 2, Day 5 and Day 9 follow-up dates with copy-ready messages.",
+    "zh-CN": "记录已发报价，查看第 2/5/9 天跟进日期，并复制现成跟进话术。"
+  },
+  "readme": {
+    "default": "README.md",
+    "zh-CN": "README.zh-CN.md"
+  },
+  "icon": "icon.png",
+  "preview": "preview.png",
+  "funding": {
+    "openCollective": "",
+    "patreon": "",
+    "github": "",
+    "custom": []
+  },
+  "keywords": [
+    "quote",
+    "follow-up",
+    "freelancer",
+    "报价",
+    "跟进",
+    "自由职业"
+  ]
+}
